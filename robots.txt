@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://servixa.com/sitemap.xml
